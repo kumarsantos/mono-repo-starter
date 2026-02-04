@@ -19,3 +19,7 @@ packages:
 ### initialize git and add ignore content
 
 ### Create diffrent projects into apps
+
+### Note:
+
+- pnpm dlx =>equivalent of npx
