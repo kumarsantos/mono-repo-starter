@@ -22,4 +22,8 @@ packages:
 
 ### Note:
 
+## npm dlx husky-init && pnpm install - command to install husky
+
 - pnpm dlx =>equivalent of npx
+- git addcom 'Add to stage and commit =>equivalent to
+- git add . then git commit -m 'Message'
