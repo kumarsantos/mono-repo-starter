@@ -8,7 +8,8 @@
     "format:check": "pnpm format --check",
     "format:write": "pnpm format --write",
     "tsc": "pnpm --parallel -r run tsc",
-    "lint": "pnpm --parallel -r run lint"
+    "lint": "pnpm --parallel -r run lint",
+    "validate": "pnpm format:write && pnpm tsc && pnpm lint "
   },
   "keywords": [],
   "author": "",
