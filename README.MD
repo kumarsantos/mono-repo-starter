@@ -1,3 +1,5 @@
+# Mono-repo setup using pnpm
+
 ### pnpm init
 
 ### delete main entry point into package json
