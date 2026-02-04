@@ -6,7 +6,8 @@
 
 ### create pnpm-workspace.yaml
 
-````packages:
+````
+packages:
    - 'apps/*'
    - 'libs/*'```
 
