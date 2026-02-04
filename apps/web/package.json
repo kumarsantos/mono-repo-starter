@@ -1,5 +1,5 @@
 {
-  "name": "@auto_space_mono_repo/web",
+  "name": "@autospace/web",
   "version": "0.1.0",
   "private": true,
   "scripts": {
